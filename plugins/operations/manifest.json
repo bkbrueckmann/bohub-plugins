@@ -1,0 +1,31 @@
+{
+  "id": "operations",
+  "name": "Operations Center",
+  "version": "1.0.0",
+  "description": "Backups, CVE-Scan, SelfHeal, Snapshots und Wartungsfenster",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": true,
+  "icon": "⚙️",
+  "tags": ["Backups", "Self-Heal", "CVE", "Privacy", "Updates", "Repair"],
+  "long_description": "Das Operations Center bündelt alle Wartungs- und Sicherheitsfunktionen. Automatische Backup-Audits prüfen Vollständigkeit. Self-Heal erkennt und behebt Probleme eigenständig. CVE-Scanner prüft installierte Software auf Schwachstellen. Privacy-Scanner findet sensible Daten.",
+  "features": [
+    "Backup-Audit & Verschlüsselungs-Check",
+    "Self-Heal Engine mit Auto-Repair",
+    "CVE-Scanner (OSV-Datenbank)",
+    "Privacy-Scanner (PII-Erkennung)",
+    "Update-Checker mit Rollback",
+    "Repair-Runner",
+    "Restore-Tests",
+    "Snapshot-Kontext-Analyse",
+    "Maintenance-Windows"
+  ],
+  "size_estimate": "~12 MB RAM",
+  "pages": ["/operations"],
+  "cards": ["Backup-Status", "CVE-Findings", "Privacy-Score"],
+  "completeness": 55
+}

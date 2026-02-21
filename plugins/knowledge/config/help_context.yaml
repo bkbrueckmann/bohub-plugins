@@ -1,0 +1,11 @@
+topics:
+  updates:
+    title: "Updates und Rollback"
+    hints:
+      - "Nutze zuerst /api/update/check."
+      - "Installationen zuerst mit dry_run pruefen."
+  selfheal:
+    title: "Self-Heal"
+    hints:
+      - "Status ueber /api/selfheal/status."
+      - "Vollen Lauf ueber /api/selfheal/run-cycle."

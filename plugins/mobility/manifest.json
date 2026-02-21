@@ -1,0 +1,30 @@
+{
+  "id": "mobility",
+  "name": "Mobilität",
+  "version": "1.0.0",
+  "description": "GPS-Tracks, ÖPNV-Abfahrten und Fahrzeugdaten",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "🚗",
+  "tags": ["GPS", "Tracks", "Fahrtenbuch", "Geofencing", "Tanken"],
+  "long_description": "Dein komplettes Mobilitäts-Cockpit. Importiere GPX-Tracks und analysiere Routen. Automatisches Fahrtenbuch mit Kilometerstand-Tracking. Geofencing für standortbasierte Automationen. Live-Tankstellenpreise in der Umgebung.",
+  "features": [
+    "GPX-Track Import & Analyse",
+    "Fahrtenbuch",
+    "Kilometerstand-Tracking",
+    "Geofence-Engine",
+    "Tankstellen-Preise (Tankerkönig)",
+    "Pendel-Muster-Erkennung",
+    "Reisekosten-Matching",
+    "Standort & GPS Dashboard"
+  ],
+  "size_estimate": "~8 MB RAM",
+  "pages": ["/mobility", "/location"],
+  "cards": ["Mobilität", "Standort"],
+  "completeness": 50
+}

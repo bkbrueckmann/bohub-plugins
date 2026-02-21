@@ -1,0 +1,8 @@
+allowed_hosts:
+  - "192.168.178.200"
+allowed_commands:
+  - "docker ps*"
+  - "docker compose *"
+  - "df -h*"
+  - "uptime"
+  - "systemctl status *"

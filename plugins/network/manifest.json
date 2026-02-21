@@ -1,0 +1,28 @@
+{
+  "id": "network",
+  "name": "Netzwerk & SSH",
+  "version": "1.0.0",
+  "description": "Netzwerk-Scan, SSH-Verwaltung, Port-Baseline und Netzwerkgeräte",
+  "author": "BOHUB",
+  "category": "network",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": true,
+  "icon": "🌐",
+  "tags": ["Netzwerk", "SSH", "Scanner", "Ports", "Drift"],
+  "long_description": "Behalte dein Heimnetzwerk im Blick. Automatisches Scanning erkennt alle Geräte und deren Ports. Drift-Erkennung meldet Änderungen gegenüber der Baseline. SSH-Management mit Allowlist und Audit-Log für sichere Fernwartung.",
+  "features": [
+    "Netzwerk-Scanner (ARP, Port-Scan)",
+    "Geräte-Erkennung & Inventar",
+    "Port-Baseline & Drift-Erkennung",
+    "SSH-Verwaltung mit Allowlist",
+    "SSH-Audit-Log",
+    "Netzwerk-Topologie"
+  ],
+  "size_estimate": "~8 MB RAM",
+  "pages": ["/network"],
+  "cards": ["Netzwerk-Status", "Drift-Hosts"],
+  "completeness": 60
+}

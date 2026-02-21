@@ -1,0 +1,30 @@
+{
+  "id": "knowledge",
+  "name": "Wissensdatenbank",
+  "version": "1.0.0",
+  "description": "Help-System, Offline-Hilfe, Favoriten, Formulare und Wissensverwaltung. Hinweis: knowledge_manager.py bleibt als Core Shared Service.",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": true,
+  "icon": "📚",
+  "tags": ["Wissen", "Inventar", "Handbücher", "Suche", "Kontext"],
+  "long_description": "Dein zentrales Wissensarchiv. Speichere Handbücher, Anleitungen und Troubleshooting-Guides. Geräte-Inventar mit Garantie- und Rechnungsdaten. Volltextsuche über alle Inhalte. Semantischer Index für kontextbezogene Suche. Offline-Hilfe für häufige Probleme.",
+  "features": [
+    "Volltextsuche",
+    "Geräte-Inventar mit Garantie",
+    "Handbücher & Anleitungen",
+    "Semantischer Index",
+    "Problem-Erkennung (ELI5)",
+    "Offline-Hilfe",
+    "Dokumenten-Quellen",
+    "Themen-Kategorisierung"
+  ],
+  "size_estimate": "~10 MB RAM",
+  "pages": ["/knowledge"],
+  "cards": ["Wissen-Übersicht"],
+  "completeness": 65
+}

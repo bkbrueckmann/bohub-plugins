@@ -1,0 +1,31 @@
+{
+  "id": "finance",
+  "name": "Finanzen",
+  "version": "1.0.0",
+  "description": "Ausgaben, Verträge, Ablaufdaten und OCR-gestützte Belegverarbeitung",
+  "author": "BOHUB",
+  "category": "finance",
+  "depends_on": ["ocr-service"],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "💰",
+  "tags": ["Finanzen", "Budget", "Belege", "Steuer", "Abos"],
+  "long_description": "Behalte deine Finanzen im Griff. Erfasse Ausgaben, verwalte Budgets und tracke Abonnements. Belege werden automatisch per OCR erfasst und kategorisiert. Steuer-Export für die Steuererklärung. Ausgaben-Prognosen helfen bei der Finanzplanung. PIN-geschütztes Dashboard.",
+  "features": [
+    "Finanz-Dashboard (PIN-geschützt)",
+    "Budget-Verwaltung",
+    "Beleg-Erkennung via OCR",
+    "Ausgaben-Kategorisierung",
+    "Abo-/Subscription-Tracker",
+    "Steuer-Export",
+    "Fahrtkosten-Export",
+    "Ausgaben-Prognosen",
+    "Preishistorie"
+  ],
+  "size_estimate": "~10 MB RAM",
+  "pages": ["/finance"],
+  "cards": ["Finanz-Übersicht"],
+  "completeness": 45
+}

@@ -1,0 +1,13 @@
+{
+  "id": "my-plugin",
+  "name": "My Plugin",
+  "version": "1.0.0",
+  "description": "Short description of what this plugin does",
+  "author": "Your Name",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.3.0",
+  "enabled_by_default": false
+}

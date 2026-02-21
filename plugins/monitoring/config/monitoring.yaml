@@ -1,0 +1,28 @@
+# Monitoring & Alerts Einstellungen
+enabled: true
+
+# Polling
+polling:
+  health_interval_seconds: 30
+  metrics_interval_seconds: 60
+
+# Schwellwerte
+thresholds:
+  cpu_warning_percent: 80
+  cpu_critical_percent: 95
+  memory_warning_percent: 85
+  memory_critical_percent: 95
+  disk_warning_percent: 80
+  disk_critical_percent: 90
+
+# Alerts
+alerts:
+  enabled: true
+  cooldown_minutes: 15
+  max_alerts_per_hour: 10
+
+# Retention
+retention:
+  metrics_history_hours: 720
+  alerts_history_days: 90
+  events_history_days: 30

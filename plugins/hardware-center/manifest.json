@@ -1,0 +1,31 @@
+{
+  "id": "hardware-center",
+  "name": "Hardware Center",
+  "version": "1.0.0",
+  "description": "DSM-Monitoring, FritzBox, Energie, Solar, Lüfter und Magic-Links-Scanner",
+  "author": "BOHUB",
+  "category": "hardware",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": true,
+  "icon": "🖥️",
+  "tags": ["DSM", "FritzBox", "Energie", "Solar", "SNMP", "Smart-Home"],
+  "long_description": "Das Hardware Center vereint alle physischen Geräte deines Heimnetzwerks in einer zentralen Oberfläche. Überwache DSM-Hardwarestatus inkl. CPU-Temperaturen, SMART-Werte und Zertifikate. Steuere deine FritzBox mit WLAN-Management, Gast-WLAN, Anruflisten und Smart-Home-Geräten. Verfolge Energieverbrauch in Echtzeit mit Peak-Erkennung und Solar-Prognosen.",
+  "features": [
+    "DSM Hardware Monitor (CPU, Temp, SMART, RAID)",
+    "SNMP & WebAPI Diagnostik",
+    "FritzBox Steuerung (WLAN, Gast-WLAN, Telefonie)",
+    "Smart-Home Geräte via AHA-Interface",
+    "Energie-Dashboard mit Echtzeit-Verbrauch",
+    "Solar-Prognose & Scheduler",
+    "Lüftersteuerung & Thermal-Logic",
+    "Zertifikats-Monitoring",
+    "FTP-NAS Zugriff über FritzBox"
+  ],
+  "size_estimate": "~25 MB RAM",
+  "pages": ["/dsm", "/fritzbox", "/energy"],
+  "cards": ["DSM Status", "FritzBox", "Energie", "Solar"],
+  "completeness": 78
+}

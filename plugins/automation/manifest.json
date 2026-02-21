@@ -1,0 +1,30 @@
+{
+  "id": "automation",
+  "name": "Automation & Autopilot",
+  "version": "1.0.0",
+  "description": "Regelbasierte Automatisierung, Workflows, Autopilot und Event-System",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "⚡",
+  "tags": ["Automation", "Rules", "Trigger", "Workflows", "Autopilot"],
+  "long_description": "Automatisiere dein Smart Home und System-Management. Erstelle Regeln mit Bedingungen und Aktionen. Event-basierte Trigger reagieren auf Systemänderungen. Self-Heal-Automationen beheben Probleme eigenständig. Genehmigungs-Workflows für kritische Aktionen.",
+  "features": [
+    "Regel-Engine mit Bedingungen",
+    "Event-basierte Trigger",
+    "Autopilot-Modus",
+    "Genehmigungs-Workflows",
+    "Simulation & Dry-Run",
+    "Workflow-Engine",
+    "Zeitfenster-Steuerung",
+    "Regel-Templates"
+  ],
+  "size_estimate": "~8 MB RAM",
+  "pages": ["/automation"],
+  "cards": ["Aktive Regeln", "Letzte Events"],
+  "completeness": 45
+}

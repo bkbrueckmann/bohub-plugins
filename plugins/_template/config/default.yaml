@@ -1,0 +1,9 @@
+# Default configuration for my-plugin
+# These values can be overridden via the BOHUB settings API or environment variables.
+
+enabled: true
+log_level: "info"
+
+# Add your plugin-specific config keys here:
+# refresh_interval_seconds: 60
+# api_base_url: ""

@@ -1,0 +1,30 @@
+{
+  "id": "monitoring",
+  "name": "Monitoring & Events",
+  "version": "1.0.0",
+  "description": "API-Health-Check, System-Monitoring, Alerts und Performance-Dashboards",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": true,
+  "icon": "📊",
+  "tags": ["Monitoring", "Events", "Logs", "Alerts", "Timeline"],
+  "long_description": "Das erweiterte Monitoring geht über die Core-Basis-Logs hinaus. Event-Timeline mit filterbarer Ansicht aller Systemereignisse. Alert-Management mit Schweregrad-Stufen. Log-Aggregation aus allen Quellen. Collector-Infrastruktur für Echtzeit-Datenerfassung.",
+  "features": [
+    "Event-Timeline",
+    "Alert-Management",
+    "Log-Aggregation & Parser",
+    "Collector-Infrastruktur",
+    "API-Health Dashboard",
+    "Maintenance-Windows",
+    "Expiry-Tracker",
+    "System-Status Aggregation"
+  ],
+  "size_estimate": "~8 MB RAM",
+  "pages": ["/monitoring"],
+  "cards": ["System-Health", "Aktive Alerts"],
+  "completeness": 55
+}

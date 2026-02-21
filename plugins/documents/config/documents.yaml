@@ -1,0 +1,7 @@
+# Dokumenten-Einstellungen
+ocr_language: "deu+eng"
+auto_naming: true
+duplicate_check: true
+retention_days: 3650
+default_category: "Inbox"
+

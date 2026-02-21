@@ -1,0 +1,18 @@
+# SSH-Einstellungen
+port: 22
+timeout_seconds: 30
+
+# Allow-List (nur diese Befehle erlaubt)
+allowlist:
+  - "ls"
+  - "cat"
+  - "docker"
+  - "docker-compose"
+  - "df"
+  - "free"
+  - "uptime"
+  - "whoami"
+
+# Self-Heal Integration
+self_heal_enabled: true
+max_retries: 3

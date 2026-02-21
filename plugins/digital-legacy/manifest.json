@@ -1,0 +1,30 @@
+{
+  "id": "digital-legacy",
+  "name": "Digitales Erbe",
+  "version": "1.0.0",
+  "description": "Sensible Dokumente, Notfallkontakte und digitale Nachlassplanung",
+  "author": "BOHUB",
+  "category": "documents",
+  "depends_on": ["ocr-service"],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "🔒",
+  "tags": ["Legacy", "Testament", "Nachlass", "Sicherheit"],
+  "long_description": "Plane deinen digitalen Nachlass verantwortungsvoll. Erstelle digitale Testamente und verwalte Zugangsdaten für Vertrauenspersonen. Schlüsselverteilung mit zeitgesteuerten Freigaben. Posthume Nachrichten an ausgewählte Empfänger. Regelmäßige Kontinuitäts-Checks prüfen die Aktualität deiner Planung.",
+  "features": [
+    "Testament-Generator",
+    "Schlüsselverteilung",
+    "Posthume Nachrichten",
+    "Inheritance Access Control",
+    "Kontinuitäts-Checks",
+    "Legacy Vault (verschlüsselt)",
+    "Legacy-Audit",
+    "Strukturierte Nachlassplanung"
+  ],
+  "size_estimate": "~5 MB RAM",
+  "pages": [],
+  "cards": ["Legacy-Status"],
+  "completeness": 30
+}

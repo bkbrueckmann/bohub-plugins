@@ -1,0 +1,30 @@
+{
+  "id": "documents",
+  "name": "Dokumentenmanagement",
+  "version": "1.0.0",
+  "description": "Dokumente scannen, archivieren, durchsuchen und intelligent organisieren. OCR-Erkennung, Timeline-Ansicht und KI-gestützte Insights.",
+  "author": "BOHUB",
+  "category": "documents",
+  "depends_on": ["ocr-service"],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "📁",
+  "tags": ["Dokumente", "OCR", "Archiv", "Scan", "Timeline"],
+  "long_description": "Verwalte alle deine Dokumente digital – vom Scan bis zum intelligenten Archiv. Automatische OCR-Texterkennung macht Dokumente durchsuchbar. Die Timeline zeigt Dokumentenhistorie chronologisch. KI-Insights analysieren Inhalte und schlagen Kategorien vor. Nahtlose Integration mit der Wissensdatenbank.",
+  "features": [
+    "Dokument-Upload & -Download",
+    "Scan-Import Pipeline",
+    "Timeline-Ansicht",
+    "KI-gestützte Insights & Kategorisierung",
+    "Volltext-Suche über OCR",
+    "Versions-Verwaltung",
+    "Metadaten-Extraktion",
+    "Verknüpfung mit Knowledge Base"
+  ],
+  "size_estimate": "~15 MB RAM",
+  "pages": ["/documents"],
+  "cards": ["Letzte Dokumente", "Scan-Queue"],
+  "completeness": 65
+}

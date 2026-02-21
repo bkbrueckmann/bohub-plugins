@@ -1,0 +1,29 @@
+{
+  "id": "ocr-service",
+  "name": "OCR Service",
+  "version": "1.0.0",
+  "description": "Tesseract OCR + PII-Detektion. Service-Plugin ohne UI – wird von documents und finance genutzt.",
+  "author": "BOHUB",
+  "category": "service",
+  "depends_on": [],
+  "is_service": true,
+  "provides_service": "ocr",
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "🔍",
+  "tags": ["OCR", "Texterkennung", "Tesseract", "Service"],
+  "long_description": "Der OCR Service stellt eine zentrale Texterkennung bereit, die von mehreren Plugins genutzt werden kann. Basierend auf Tesseract OCR mit optimierten Modellen für deutsche Dokumente. Unterstützt PDF, Bilder (PNG, JPG, TIFF) und mehrseitige Scans. PII-Erkennung zum Schutz persönlicher Daten.",
+  "features": [
+    "Tesseract OCR Engine",
+    "Deutsch & Englisch Support",
+    "PDF-Verarbeitung",
+    "Bild-Erkennung (PNG, JPG, TIFF)",
+    "PII-Detektion",
+    "Batch-Verarbeitung",
+    "Shared Service API für andere Plugins"
+  ],
+  "size_estimate": "~40 MB RAM",
+  "pages": [],
+  "cards": [],
+  "completeness": 70
+}

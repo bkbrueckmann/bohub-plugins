@@ -1,0 +1,8 @@
+# Network devices settings
+enabled: true
+discovery:
+  enabled: true
+  interval_seconds: 900
+  subnet: "192.168.178.0/24"
+inventory:
+  cache_ttl_seconds: 600

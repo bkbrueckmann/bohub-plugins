@@ -1,0 +1,11 @@
+"use client";
+
+import CategoryModulePage from "@/components/CategoryModulePage";
+import { getCategoryByRoute } from "@/lib/categoryCatalog";
+
+export default function FinancePage() {
+  const category = getCategoryByRoute("/finance");
+  if (!category) return null;
+  return <CategoryModulePage category={category} />;
+}
+

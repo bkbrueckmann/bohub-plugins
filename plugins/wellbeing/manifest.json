@@ -1,0 +1,31 @@
+{
+  "id": "wellbeing",
+  "name": "Gesundheit & Wohlbefinden",
+  "version": "1.0.0",
+  "description": "Gesundheitsmetriken, Gewohnheiten, Fitness und persönliches Wohlbefinden",
+  "author": "BOHUB",
+  "category": "health",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "❤️",
+  "tags": ["Gesundheit", "Habits", "Schlaf", "Fitness", "Ernährung"],
+  "long_description": "Kümmere dich um dein Wohlbefinden. Tracke Gewohnheiten, analysiere Schlafmuster und verfolge Fitness-Ziele. Ernährungs-Analyse mit Nährwert-Berechnung. Persönliche Entwicklung mit Zielen und Achievements. KI-gestützte Empfehlungen für Work-Life-Balance.",
+  "features": [
+    "Habit-Tracker",
+    "Schlaf-Analyse",
+    "Fitness-Tracking",
+    "Ernährungs-Analyse",
+    "Persönliche Entwicklung & Ziele",
+    "Achievements-System",
+    "Health-Risk Assessment",
+    "Life-Balance KI",
+    "Motivations-Assistent"
+  ],
+  "size_estimate": "~10 MB RAM",
+  "pages": ["/health"],
+  "cards": ["Wellbeing-Score", "Habits heute"],
+  "completeness": 40
+}

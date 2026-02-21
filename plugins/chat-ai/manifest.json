@@ -1,0 +1,30 @@
+{
+  "id": "chat-ai",
+  "name": "Assistent & Chat",
+  "version": "1.0.0",
+  "description": "LLM-Chat, Ollama-Integration, AI-Life und Magic-Links KI-Beschreibungen",
+  "author": "BOHUB",
+  "category": "ai",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "🤖",
+  "tags": ["Chat", "KI", "Assistent", "LLM", "Kontext"],
+  "long_description": "Dein persönlicher KI-Assistent kennt den Kontext deines Systems. Stelle Fragen zu DSM-Status, Netzwerk, Dokumenten oder Finanzen und erhalte kontextbezogene Antworten. Aktionsvorschläge basierend auf Live-Daten. Unterstützt Cloud-LLMs und lokale Modelle via Ollama.",
+  "features": [
+    "Kontext-Chat (modulbezogen)",
+    "Intent-Router",
+    "Aktionsvorschläge",
+    "AI-Life Integration",
+    "Advanced AI Guardrails",
+    "Multi-LLM Support (Cloud + Local)",
+    "Prompt-Sanitizer",
+    "Chat-Historie"
+  ],
+  "size_estimate": "~15 MB RAM",
+  "pages": ["/assistant", "/ai-models"],
+  "cards": ["AI-Status"],
+  "completeness": 60
+}

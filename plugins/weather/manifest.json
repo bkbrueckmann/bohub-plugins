@@ -1,0 +1,30 @@
+{
+  "id": "weather",
+  "name": "Wetter Monitor",
+  "version": "1.0.0",
+  "description": "Wettervorhersage, DWD-Warnungen und Wetterprovider-Status",
+  "author": "BOHUB",
+  "category": "system",
+  "depends_on": [],
+  "is_service": false,
+  "provides_service": null,
+  "min_bohub_version": "0.2.0",
+  "enabled_by_default": false,
+  "icon": "⛅",
+  "tags": ["Wetter", "Vorhersage", "DWD", "Temperatur", "Wind"],
+  "long_description": "Präzise Wettervorhersagen aus mehreren Quellen gleichzeitig. Vergleiche Prognosen von Open-Meteo, Bright Sky (DWD) und MET Norway. Automatische Provider-Auswahl bei Ausfällen. Wetter-Warnungen als Notifications. Standort-basierte Vorhersagen mit Höhenkorrektur.",
+  "features": [
+    "Multi-Provider Forecast",
+    "Open-Meteo Integration",
+    "Bright Sky (DWD) Integration",
+    "MET Norway Integration",
+    "Wetter-Warnungen",
+    "Standort-Genauigkeit mit Höhe",
+    "Provider-Fallback bei Ausfall",
+    "24h/48h/7-Tage Vorhersage"
+  ],
+  "size_estimate": "~5 MB RAM",
+  "pages": ["/weather"],
+  "cards": ["Wetter aktuell", "Vorhersage"],
+  "completeness": 75
+}
